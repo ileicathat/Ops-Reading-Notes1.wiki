@@ -1,3 +1,7 @@
+Justin Dotson
+01-25-23
+ops-102d6 Reading notes 5
+
 # Readings: Installing Virtualbox with Linux Terminal
 
 Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
