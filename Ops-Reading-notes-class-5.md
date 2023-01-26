@@ -25,10 +25,15 @@ What are the commands to change directories, list the file’s contents and rena
 
 Each of these tasks required its own program or command: one to change directories (cd), another to list their contents (ls), a third to rename or move files (mv), and so on.
 
-What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+What are relative and absolute paths? 
+
 
 1. An **Absolute** path starts from the root directory
 2. A **Relative** path starts from the current directory
+
+What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+
+1. '**~**' or '**/**' is a shortcut for home directory
 
 
 
